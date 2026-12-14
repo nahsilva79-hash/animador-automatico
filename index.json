@@ -1,5 +1,12 @@
 [
  {
+  "id": "v20261214122440",
+  "titulo": "O Cinema Mal-Assombrado",
+  "estilo": "medo",
+  "criado": "2026-12-14T12:28:27",
+  "status": "previa"
+ },
+ {
   "id": "v20261214081447",
   "titulo": "O Mistério da Eutrofização",
   "estilo": "curio3d",
