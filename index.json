@@ -1,5 +1,12 @@
 [
  {
+  "id": "v20261215193858",
+  "titulo": "Placas Solares",
+  "estilo": "explica3d",
+  "criado": "2026-12-15T19:44:18",
+  "status": "previa"
+ },
+ {
   "id": "v20261215193149",
   "titulo": "O que é um átomo?",
   "estilo": "curio3d",
